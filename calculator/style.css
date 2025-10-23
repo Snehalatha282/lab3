@@ -1,4 +1,6 @@
-        body {
+
+
+body {
             background: #f3f3f3;
             font-family: 'Segoe UI', sans-serif;
             display: flex;
@@ -44,3 +46,8 @@
         button.equal { background: #2196f3; color: #fff; grid-column: span 2; }
         button.clear { background: #e53935; color: #fff; }
         button:active { background: #444; }
+
+
+
+
+
